@@ -75,8 +75,15 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-white/10 py-5 text-center text-xs text-white/55">
-        © {new Date().getFullYear()} BakePanSwap.com · All rights reserved · {LEGAL_OWNER}
+      <div className="border-t border-white/10 py-5 text-center text-xs text-white/65">
+        © {new Date().getFullYear()} BakePanSwap.com · This website is owned by{" "}
+        <Link
+          href="/carlos-eden-lingan-borja/"
+          className="font-semibold text-[#f3be6d] hover:underline"
+        >
+          CARLOS EDEN LINGAN BORJA
+        </Link>
+        .
       </div>
     </footer>
   );
