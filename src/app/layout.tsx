@@ -9,6 +9,7 @@ import ClientEffects from "@/components/ClientEffects";
 import BakePanSwapChatWidget from "@/components/BakePanSwapChatWidget";
 import { ADSENSE_CLIENT, SITE_NAME, SITE_URL } from "@/lib/content";
 import "./globals.css";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -58,6 +59,7 @@ export default function RootLayout({
         <Footer />
         <ClientEffects />
         <BakePanSwapChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
